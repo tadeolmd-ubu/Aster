@@ -1,16 +1,15 @@
 # Module: aster-ui-src
 
-**Ubicación:**
-`/home/tadeofed/temp/2026-07-22T16:35:56-420Z-Aster-git/repository/aster-ui/src`
+Command-line entry point that parses flags and runs the AST printer.
 
-## Estructura de Archivos
+## File Structure
 
-| Archivo | Propósito |
-| :--- | :--- |
-| `main.rs` | Módulo en Rust |
+| File | Purpose |
+|------|------|
+| `main.rs` | Command runner that prints the AST from parsed files |
 
-## Funciones
+## Functions
 
-| Nombre | Tipo | Asíncrono | Archivo |
-| :--- | :--- | :--- | :--- |
-| main | indefinido | | `main.rs` |
+| Name | Kind | Async | File | Description |
+|------|------|------|------|------|
+| main | undefined |  | `main.rs` | Runs the application and prints the generated AST. |

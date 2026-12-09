@@ -1,15 +1,12 @@
 # Module: process
 
-**Ubicación:**
-```
-/home/tadeofed/temp/2026-07-22T16-35-56-420Z-Aster-git/repository/aster-core/src/process
-```
+Process module that defines the application entry point, command-line parsing, and project model validation.
 
-## Estructura de Archivos
+## File Structure
 
-| Archivo | Propósito |
-| :--- | :--- |
-| `enumerator.rs` | Módulo Rust |
-| `mod.rs` | Módulo Rust |
-| `model.rs` | Módulo Rust |
-| `snapshot.rs` | Módulo Rust |
+| File | Purpose |
+|------|------|
+| `enumerator.rs` | Process repository enumerator that yields module and file entries. |
+| `mod.rs` | Application setup, command-line parsing, and main entry point. |
+| `model.rs` | Repository, module, and file model definitions used by the process. |
+| `snapshot.rs` | Snapshot writer that serializes the in-memory project model. |

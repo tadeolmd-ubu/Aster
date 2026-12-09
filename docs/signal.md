@@ -1,13 +1,10 @@
 # Module: signal
 
-**Ubicación:**
-```
-/home/tadeofed/temp/2026-07-22T16:35:56-420Z-Aster-git/repository/aster-core/src/signal
-```
+Signal handling and notification helpers that provide an expressive way to send and receive signals between tasks.
 
-## Estructura de Archivos (File Structure)
+## File Structure
 
-| Archivo | Propósito |
-| :--- | :--- |
-| `mod.rs` | Módulo Rust |
-| `sender.rs` | Módulo Rust |
+| File | Purpose |
+|------|------|
+| `mod.rs` | Entry point that reexports the public signals, sender, and receiver helpers. |
+| `sender.rs` | Helper that sends and manages outgoing signal notifications for the application. |

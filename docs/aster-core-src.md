@@ -1,9 +1,9 @@
 # Module: aster-core-src
 
-**Ubicación:** `/home/tadeofed/temp/2026-07-22T16-35-56-420Z-Aster-git/repository/aster-core/src`
+Core entrypoint and common helpers used by Aster components.
 
-## Estructura de archivos
+## File Structure
 
-| Archivo | Propósito |
-| :--- | :--- |
-| `lib.rs` | Módulo Rust |
+| File | Purpose |
+|------|------|
+| `lib.rs` | Core entrypoint and application setup helper used across Aster projects. |

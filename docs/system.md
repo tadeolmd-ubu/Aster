@@ -1,11 +1,11 @@
 # Module: system
 
-**Ubicación:** `/home/tadeofed/temp/2026-07-22T16:35:56-420Z-Aster-git/repository/aster-core/src/system`
+System abstractions that manage CPU and memory resources.
 
-## Estructura de Archivos
+## File Structure
 
-| Archivo | Propósito |
-| :--- | :--- |
-| `cpu.rs` | Módulo Rust |
-| `memory.rs` | Módulo Rust |
-| `mod.rs` | Módulo Rust |
+| File | Purpose |
+|------|------|
+| `cpu.rs` | Implements the CPU abstraction, which manages the available cores. |
+| `memory.rs` | Implements the Memory abstraction, which tracks allocated pages. |
+| `mod.rs` | Exports the system module and defines its public entry points. |

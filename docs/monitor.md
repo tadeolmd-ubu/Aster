@@ -1,12 +1,10 @@
-```markdown
 # Module: monitor
 
-**Ubicación:** `/home/tadeofed/temp/2026-07-22T16-35-56-420Z-Aster-git/repository/aster-core/src/monitor`
+Monitor that collects and sends Prometheus metrics and traces from the application.
 
-## Estructura de Archivos
+## File Structure
 
-| Archivo | Propósito |
-| :--- | :--- |
-| `collector.rs` | Módulo escrito en Rust |
-| `mod.rs` | Módulo escrito en Rust |
-```
+| File | Purpose |
+|------|------|
+| `collector.rs` | Collector implementation that gathers metrics and traces from the application |
+| `mod.rs` | Module definition, exports the collector and its dependencies |

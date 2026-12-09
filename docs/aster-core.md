@@ -1,11 +1,9 @@
 # Module: aster-core
 
-**Ubicación:** `/home/tadeofed/temp/2026-07-22T16:35:56-420Z-Aster-git/repository/aster-core`
+Core components and utilities used by Aster applications.
 
-***
+## File Structure
 
-## Estructura de Archivos
-
-| Archivo | Propósito |
-| :--- | :--- |
-| `Cargo.toml` | Configuración de Cargo |
+| File | Purpose |
+|------|------|
+| `Cargo.toml` | Project manifest and dependencies for Aster's runtime environment |

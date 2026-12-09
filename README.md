@@ -1,27 +1,29 @@
-# Aster-git
+# Aster
 
-## Resumen General
+System monitoring and process analysis UI that aggregates data from multiple sources
 
-| Tecnología |
-| :--- |
+## Overview
+
+| Technology |
+|------|
 | Rust |
 
-| Tecnología | Archivo |
-| :--- | :--- |
+| Technology | File |
+|------|------|
 | Rust | lib.rs |
 | Rust | main.rs |
 
-## Información del Proyecto
+## Project Info
 
-| Campo | Valor |
-| :--- | :--- |
-| Versión | 0.1.0 |
-| Edición | 2024 |
+| Field | Value |
+|------|------|
+| Version | 0.1.0 |
+| Edition | 2024 |
 
-## Estructura del Proyecto
+## Project Structure
 
 ```
-repository/
+Aster/
 ├── .gitignore
 ├── ARCHITECTURE.md
 ├── Cargo.lock
@@ -58,19 +60,23 @@ repository/
     ├── aster-core.md
     ├── aster-ui-src.md
     ├── aster-ui.md
+    ├── monitor.md
+    ├── process.md
     ├── repository.md
-    └── src.md
+    ├── signal.md
+    ├── src.md
+    └── system.md
 ```
 
-## Módulos
+## Modules
 
-| Módulo | Ruta | Archivos |
-| :--- | :--- | :--- |
-| [aster-core](docs/aster-core.md) | `aster-core` | 1 |
-| [src](docs/aster-core-src.md) | `aster-core/src` | 1 |
-| [monitor](docs/monitor.md) | `aster-core/src/monitor` | 2 |
-| [process](docs/process.md) | `aster-core/src/process` | 4 |
-| [signal](docs/signal.md) | `aster-core/src/signal` | 2 |
-| [system](docs/system.md) | `aster-core/src/system` | 3 |
-| [aster-ui](docs/aster-ui.md) | `aster-ui` | 1 |
-| [src](docs/aster-ui-src.md) | `aster-ui/src` | 1 |
+| Module | Files | Description |
+|------|------|------|
+| [aster-core](docs/aster-core.md) | 1 | Process and system monitoring facade that collects metrics from multiple sources. |
+| [src](docs/aster-core-src.md) | 1 | Rust |
+| [monitor](docs/monitor.md) | 2 | Collector that aggregates metric data from the monitored systems. |
+| [process](docs/process.md) | 4 | Model and snapshot helpers used by the process enumerator. |
+| [signal](docs/signal.md) | 2 | In-process signal sender used for cancellation and shutdown signaling. |
+| [system](docs/system.md) | 3 | Low-level CPU and memory usage collectors. |
+| [aster-ui](docs/aster-ui.md) | 1 | Web application that aggregates data from the monitoring facade and displays it to users. |
+| [src](docs/aster-ui-src.md) | 1 | Rust |
