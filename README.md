@@ -1,6 +1,6 @@
 # Aster
 
-System monitoring and process analysis UI that aggregates data from multiple sources
+Aster is a distributed system that collects and monitors application metrics across hosts. It exposes Prometheus targets and supports the OpenTelemetry collector protocol.
 
 ## Overview
 
@@ -51,32 +51,21 @@ Aster/
 │           ├── cpu.rs
 │           ├── memory.rs
 │           └── mod.rs
-├── aster-ui
-│   ├── Cargo.toml
-│   └── src
-│       └── main.rs
-└── docs
-    ├── aster-core-src.md
-    ├── aster-core.md
-    ├── aster-ui-src.md
-    ├── aster-ui.md
-    ├── monitor.md
-    ├── process.md
-    ├── repository.md
-    ├── signal.md
-    ├── src.md
-    └── system.md
+└── aster-ui
+    ├── Cargo.toml
+    └── src
+        └── main.rs
 ```
 
 ## Modules
 
 | Module | Files | Description |
 |------|------|------|
-| [aster-core](docs/aster-core.md) | 1 | Process and system monitoring facade that collects metrics from multiple sources. |
-| [src](docs/aster-core-src.md) | 1 | Rust |
-| [monitor](docs/monitor.md) | 2 | Collector that aggregates metric data from the monitored systems. |
-| [process](docs/process.md) | 4 | Model and snapshot helpers used by the process enumerator. |
-| [signal](docs/signal.md) | 2 | In-process signal sender used for cancellation and shutdown signaling. |
-| [system](docs/system.md) | 3 | Low-level CPU and memory usage collectors. |
-| [aster-ui](docs/aster-ui.md) | 1 | Web application that aggregates data from the monitoring facade and displays it to users. |
-| [src](docs/aster-ui-src.md) | 1 | Rust |
+| [aster-core](docs/aster-core.md) | 1 | Metrics collector and exporter for Prometheus and OpenTelemetry. |
+| [src](docs/aster-core-src.md) | 1 | Rust entry point that sets up the application. |
+| [monitor](docs/monitor.md) | 2 | Implements the metrics collection, processing, and exposure logic. |
+| [process](docs/process.md) | 4 | Defines models for processes, snapshots, and enumerators used by monitors. |
+| [signal](docs/signal.md) | 2 | Implements signal senders that notify applications about events. |
+| [system](docs/system.md) | 3 | Implements system metric collectors and exposes the CPU and memory metrics. |
+| [aster-ui](docs/aster-ui.md) | 1 | Simple UI entry point that runs the dashboard application. |
+| [src](docs/aster-ui-src.md) | 1 | Rust entry point that sets up the UI application. |
